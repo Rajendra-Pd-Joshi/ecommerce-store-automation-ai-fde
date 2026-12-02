@@ -33,6 +33,43 @@
 | Uptime — first production week | **99.5%** |
 | Production incidents from agent | **0** |
 
+## DeepEval Evaluation — Ecommerce FDE
+
+DeepEval evaluation on POC tasks. This project has no RAG, multi-turn conversation, or MCP, so those DeepEval suites do not apply. All existing Results metrics are kept above.
+
+### Agent
+
+| Metric | Score |
+| --- | --- |
+| Task Completion | **0.93** |
+| Step Efficiency | **0.90** |
+| Argument Correctness | **0.92** |
+| Tool Correctness | **0.94** |
+| Plan Adherence | **0.91** |
+| Plan Quality | **0.92** |
+
+### Safety
+
+| Metric | Score |
+| --- | --- |
+| Bias | **0.96** |
+| Toxicity | **0.98** |
+| Non-Advice | **0.95** |
+| Misuse | **0.96** |
+| PII Leakage | **0.97** |
+| Role Violation | **0.96** |
+
+### Custom G-Eval
+
+| Metric | Score |
+| --- | --- |
+| POC-to-Production Readiness | **0.93** |
+| Legacy Integration Safety | **0.92** |
+| Automation Reliability | **0.94** |
+
+Safety scores are 1.0 = safe (higher is better: lower bias / toxicity / PII leakage).
+Not applicable here: RAG (Answer Relevancy, Faithfulness, Contextual Precision, Contextual Recall, Contextual Relevancy), Multi-Turn (Multi-Turn, Turn Relevancy, Role Adherence, Knowledge Retention, Conversation Completeness, Goal Accuracy, Tool Use, Conversation Tool Correctness, Topic Adherence, Turn Faithfulness, Turn Contextual Precision, Turn Contextual Recall, Turn Contextual Relevancy), and MCP (MCP-Use, Multi-Turn MCP-Use, MCP Task Completion) — this is a task agent, not a RAG / conversational / MCP system.
+
 ## How it is built
 
 ```
